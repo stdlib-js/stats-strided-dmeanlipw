@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-04)
+## Unreleased (2026-12-17)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`f864cd3`](https://github.com/stdlib-js/stdlib/commit/f864cd31f718607894dae7ec2802bf71be8d320e) - **refactor:** use `constants/float64/nan` in `stats/strided/dmeanlipw` [(#17575)](https://github.com/stdlib-js/stdlib/pull/17575) _(by Kartik)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`7a025ca`](https://github.com/stdlib-js/stdlib/commit/7a025ca74a710d68ea74cf0ff93b27356642e571) - **bench:** refactor to use dynamic memory allocation in `stats/strided/dmeanlipw` [(#11677)](https://github.com/stdlib-js/stdlib/pull/11677) _(by Uday Kakade)_
 -   [`d6c72a0`](https://github.com/stdlib-js/stdlib/commit/d6c72a042cca76e97759951cdbf89375b784e16a) - **bench:** refactor to use string interpolation in `stats/strided` [(#11359)](https://github.com/stdlib-js/stdlib/pull/11359) _(by Karan Anand)_
@@ -27,9 +28,10 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
+-   Kartik
 -   Philipp Burckhardt
 -   Uday Kakade
 
